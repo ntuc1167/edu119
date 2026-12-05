@@ -4,6 +4,18 @@
 
 線上版（Lovable）：https://edu119.lovable.app
 
+## 正式收件已啟用（2026-12-05）
+
+表單現已連接 Google Apps Script 後端，送出後資料寫入教育處試算表、PDF 存入雲端硬碟，並產生通報編號。
+
+- 填報表單：https://ntuc1167.github.io/edu119/ （GitHub Pages）
+- 管理後台：https://ntuc1167.github.io/edu119/admin.html （統計、篩選、改狀態、刪除、匯出 CSV／JSON）
+- 後端：https://script.google.com/macros/s/AKfycbyQbVYsmS9cdGU8yhuQlJyOI4TXkz9vJYz1GS9JB4pEyWWHvFvZiDzHUh06Ohmle-DkYQ/exec （Apps Script，專案「EDU119 災損回報後端」）
+- 收件試算表：https://docs.google.com/spreadsheets/d/1jG4Dk6lynXUeCOq2Ppcq8SgpPogeBd9-75sVeQS5xM8/edit
+- 附件資料夾：https://drive.google.com/drive/folders/18N-G3IbMRghPTFyuwICWiFYSczKJw3pj
+
+後端原始碼見 `Code.gs`。若後端未連接（網址未設定），表單會退回本機儲存模式。
+
 ## EDU119 2.0（本 repo 內含單檔重建版）
 
 `index.html` 是依原站截圖重建的 2.0 版，HTML、CSS、JavaScript、學校名冊及表單全部整合在同一檔案內（約 38KB），可直接部署到 GitHub Pages。
