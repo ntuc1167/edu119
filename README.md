@@ -6,6 +6,8 @@
 
 線上版（Lovable）：https://edu119.lovable.app
 
+> Codex for Open Source application notes: [CODEX_FOR_OSS.md](CODEX_FOR_OSS.md)
+
 ## 正式收件已啟用（2026-12-05）
 
 表單現已連接 Google Apps Script 後端，送出後資料寫入教育處試算表、PDF 存入雲端硬碟，並產生通報編號。
